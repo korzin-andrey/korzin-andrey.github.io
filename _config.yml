@@ -16,7 +16,7 @@ timezone:
 
 title: KorzinAI # the main title
 
-tagline: Блог о машинном обучении, математическом моделировании и образовании # it will display as the subtitle
+tagline: "" # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   A minimal, responsive and feature-rich Jekyll theme for technical writing.
@@ -73,6 +73,8 @@ analytics:
     id: # fill in your Cloudflare Web Analytics token
   fathom:
     id: # fill in your Fathom Site ID
+  yandex:
+    id: 114902267 # fill in your Yandex Metrika counter ID (e.g. 12345678)
 
 # Page views settings
 pageviews:
